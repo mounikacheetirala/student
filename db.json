@@ -1,0 +1,108 @@
+{
+  "students": [
+    {
+      "name": "Rahul",
+      "marks": 73,
+      "location": "Nellore",
+      "age": 23,
+      "isPresent": true,
+      "id": "pSYKBjUaT7I"
+    },
+    {
+      "name": "Sneha",
+      "marks": 81,
+      "location": "Visakhapatnam",
+      "age": 21,
+      "isPresent": false,
+      "id": "3jBi0RQg494"
+    },
+    {
+      "name": "Anil",
+      "marks": 67,
+      "location": "Vijayawada",
+      "age": 21,
+      "isPresent": false,
+      "id": "mhaVN3-gIbc"
+    },
+    {
+      "name": "Divya",
+      "marks": 95,
+      "location": "Tirupati",
+      "age": 22,
+      "isPresent": true,
+      "id": "6WJQvPf6dp4"
+    },
+    {
+      "name": "Priya",
+      "marks": 88,
+      "location": "Chennai",
+      "age": 22,
+      "isPresent": true,
+      "id": "uQ76nJU5gjg"
+    },
+    {
+      "name": "Mohith",
+      "marks": "23",
+      "location": "hyderabad",
+      "age": "21",
+      "id": "VS8rLKkHwF8"
+    },
+    {
+      "name": "Meena",
+      "marks": "78",
+      "location": "Bangalore",
+      "age": "23",
+      "isPresent": "true",
+      "id": "1EWQagxeXPw"
+    },
+    {
+      "name": "Anjali",
+      "marks": "89",
+      "location": "Andhra",
+      "age": "23",
+      "isPresent": "false",
+      "id": "xoR1pSi1keU"
+    },
+    {
+      "name": "John",
+      "marks": "87",
+      "location": "Mumbai",
+      "age": "23",
+      "isPresent": true,
+      "id": "wDiy0nrxFE0"
+    },
+    {
+      "name": "Varun",
+      "marks": "89",
+      "location": "Bangalore",
+      "age": "21",
+      "isPresent": false,
+      "id": "qd87OGOSEnE"
+    },
+    {
+      "name": "Ram",
+      "marks": "90",
+      "location": "Andhra",
+      "age": "23",
+      "isPresent": false,
+      "id": "B9YO2w2i1xs"
+    },
+    {
+      "name": "ganesh",
+      "marks": "87",
+      "location": "guntur",
+      "age": "23",
+      "isPresent": true,
+      "id": "AzKMMSz6u54"
+    },
+    {
+      "name": "tharun",
+      "marks": 89,
+      "location": "Kadapa",
+      "age": 23,
+      "isPresent": true,
+      "id": "FeB_Ec6R-zc"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
